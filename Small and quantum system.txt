@@ -1,0 +1,54 @@
+The Small and Quantum's System
+I. The Thermal Framework (The Rantge Scale)
+This is the absolute baseline for all thermodynamic calculations within the observatory.
+
+456 Rantge: The point at which water freezes.
+
+765 Rantge: The point at which water boils.
+
+309 Rantge Units: The fundamental delta between freezing and boiling.
+
+1,038 Rantge: The "Two Room Temperature" calibration point for energy.
+
+II. The Oerstian Version (Spatial, Mass, and Energy)
+1. Linear Distance (The Hydrogen Scale)
+1 Antrom: The diameter of exactly one hydrogen atom.
+
+1 Atton: Exactly 1/100 of an Antrom.
+
+1 Femton: Exactly 1/1,000 of an Atton.
+
+1 Yocton: Exactly 1/50,000 of a Femton.
+
+1 Nanon: Exactly 8,536.25 Antroms.
+
+1 Micreon: Exactly 100 Nanons.
+
+1 Beome: Exactly 1,000,000 Micreons.
+
+2. Mass (The Gold Scale)
+1 Zepton: The mass where a gold atomic weight is defined as exactly 100.
+
+3. Energy (The Collision Scale)
+1 Yatron: The energy of a hydrogen atom colliding with another hydrogen atom at exactly 1,038 Rantge.
+
+III. The Wolfenstein Version (Electrodynamics and Force)
+1. Electromagnetics (The Material Standards)
+1 Abmassion: The magnetic field (H field strength) of a single zinc atom.
+
+1 Atomhenry: The inductance of an aluminium atom.
+
+1 AtomSiemen: The conductance of a single copper atom.
+
+2. Charge and Current (The Electronic Standards)
+1 Electroncharge: Exactly 100 charges of a hydrogen electron.
+
+1 Atomcurrent: The current of exactly one thousand electrons flowing through a point per second.
+
+3. Derived Electrical Units
+1 Atomvolt: Exactly one Yatron per one Electroncharge.
+
+1 Atomohm: The resistance of exactly one Atomvolt and one Atomcurrent.
+
+4. Kinetics (The Force Standard)
+1 Atomforce: The force required to accelerate one hydrogen atom by exactly one nanon per second squared.
